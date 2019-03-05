@@ -27,7 +27,7 @@ We mainly have two types of restrictions:
 
 # Step 4: Mongodb and Vacations-manager.
 
-In order to use our frontend API, you will need to create a json file in `./src/config` folder, that would will name `dev.config.json`. This file will contain this definition:
+In order to use our frontend API, you will need to create a json file in `./src/config` folder, named `dev.config.json`. This file will contain this definition:
 
 ```
 {
